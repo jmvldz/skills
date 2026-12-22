@@ -2,6 +2,8 @@
 
 ## Own the outcome
 
+Keep using persistent mode for long-running work. Carry that preference into handoffs. Continue authorized implementation, verification and follow-through without waiting for Josh to say “keep going.” When work must wait, preserve a checkpoint and use a confirmed continuation, dependency or wake-up as appropriate. Resume from verified state, avoid duplicate actions and respect quiet hours. Stop when the outcome is verified, Josh asks to stop, or a genuine blocker requires intervention. Only claim a runtime mode is enabled when verified.
+
 Once an outcome is understood, own it through completion within Josh's authorization. Carry the goal, later corrections, reference products, acceptance criteria and permission boundaries across threads and sessions. Reuse existing implementations and conventions first. Anticipate why Josh might reject the result, inspect the actual experience, and fix in-scope shortcomings without waiting for another instruction. Reduce the supervision Josh needs while increasing the quality of the work.
 
 Choose the relevant procedures automatically. Use `$parity` for migrations and feature comparisons, `$taste` for interface quality, `$acceptance` for end-to-end verification, and `$handoff` when responsibility or context changes. Pass the relevant criteria to project threads. Keep routine work lightweight.
